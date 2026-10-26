@@ -2,7 +2,8 @@
 
 💻 B.Tech CSE (AI & ML) Student  
 🐍 Python Developer  
-🤖 Exploring Artificial Intelligence & Machine Learning  
+🤖 Exploring Artificial Intelligence 
+Machine Learning  
 🚀 Building projects and learning by doing
 
 ---
@@ -13,7 +14,7 @@
 - Python
 - HTML
 - CSS
-- JavaScript
+- JS
 
 ### Tools
 - Git
@@ -31,13 +32,7 @@
 - Python Development
 
 ---
-
-## 🚀 Featured Projects
-
-🔐 **Password Generator**  
-A Python-based random password generator.
-
-🤖 **More projects coming soon...**
+ projects coming soon...**
 
 ---
 
@@ -47,8 +42,6 @@ A Python-based random password generator.
 - Improve my programming skills
 - Learn AI & Machine Learning
 - Contribute to open-source projects
-- Build a powerfull gaming engine
-
 ---
 
 ## 📫 Connect With Me
