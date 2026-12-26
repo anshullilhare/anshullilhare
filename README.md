@@ -62,7 +62,7 @@ A beginner project built to practise programming fundamentals.
 <p>
   <img src="https://img.shields.io/badge/Python-Learning-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python learning" />
   <img src="https://img.shields.io/badge/C%2B%2B-Learning-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++ learning" />
-  <img src="https://img.shields.io/badge/Go-Exploring-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go exploring" />
+  <img src="https://img.shields.io/badge/Go-Learning-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go learning" />
   <img src="https://img.shields.io/badge/Git%20%26%20GitHub-Workflow-181717?style=for-the-badge&logo=github&logoColor=white" alt="Git and GitHub" />
 </p>
 
