@@ -50,12 +50,27 @@ An early-stage technology initiative exploring programming languages and develop
 ### LUJIN
 A programming-language project. My current contribution focuses on the interpreter, basic program execution, testing, and error handling. The project also includes grammar, lexer, and parser work.
 
-### Password Generator
-A beginner project built to practise programming fundamentals.
+### LUJIN — Programming Language Project
 
-<a href="https://github.com/anshullilhare/password-generator">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=anshullilhare&repo=password-generator&theme=transparent&hide_border=true" alt="Password Generator repository card" />
-</a>
+<div align="left">
+  <img src="https://img.shields.io/badge/Status-In%20Development-orange?style=flat-square" alt="In development" />
+  <img src="https://img.shields.io/badge/Project-Programming%20Language-6f42c1?style=flat-square" alt="Programming language project" />
+</div>
+
+LUJIN is a programming-language project focused on building its language structure and execution system.
+
+**My contributions — Anshul**
+- Interpreter development
+- Basic program execution
+- Testing and debugging
+- Error-handling implementation
+
+**Co-founder contribution — Rashika**
+- Language grammar
+- Lexer
+- Parser
+
+The project is under active development; these describe our current areas of work, not a claim that the entire language is complete.
 
 ## 🛠️ Currently Learning
 
