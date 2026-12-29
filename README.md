@@ -29,7 +29,7 @@ I prefer learning by building, testing ideas, debugging problems, and improving 
   <tr>
     <td width="33%" valign="top">
       <h3>💻 Software Development</h3>
-      <p>Programming fundamentals<br/>Problem solving<br/>Building small projects<br/>Testing and debugging</p>
+      <p>Programming fundamentals<br/>Problem solving<br/>Building projects<br/>Testing and debugging</p>
     </td>
     <td width="33%" valign="top">
       <h3>⚙️ Language Engineering</h3>
